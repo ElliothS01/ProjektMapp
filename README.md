@@ -1,10 +1,10 @@
 # ProjektMapp
 
-A collection of projects. Each folder is a separate project with its own README.
+A collection of projects. Each folder/project has its own README.
 
 | Project | Description |
 |---|---|
-| [Journal task app](Journal%20task%20app/) | Journal with moods and insights, plus a task list. React + TypeScript + Vite. |
+| [Journal task app](Journal%20task%20app/) | Write your Journal and create daily tasks/plan week. Tech stack: TypeScript, React and Vite |
 
 ## Working on a project
 
